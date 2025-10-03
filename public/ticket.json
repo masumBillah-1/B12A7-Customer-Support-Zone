@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1001,
+    "title": "Login Issues - Can't Access Account",
+    "status": "Open",
+    "description": "Customer is unable to log in to their account.They've tried resetting their password multiple times.....",
+    "priority": "HIGH",
+    "customer": "Michael Brown",
+    "createdAt": "2024-01-17"
+  },
+  {
+    "id": 1002,
+    "title": "Payment Failure on Checkout",
+    "status": "In Progress",
+    "description": "Several users are reporting that credit card transactions fail during checkout.The issue occurs ....",
+    "priority": "HIGH",
+    "customer": "Sarah Ahmed",
+    "createdAt": "2024-01-18"
+  },
+  {
+    "id": 1003,
+    "title": "Password Reset Email Not Received",
+    "status": "Open",
+    "description": "Password reset links are not being sent to customers' registered emails.Affected users cannot log in or....",
+    "priority": "MEDIUM",
+    "customer": "John Smith",
+    "createdAt": "2024-01-19"
+  },
+  {
+    "id": 1004,
+    "title": "App Crashing on Android 14",
+    "status": "Open",
+    "description": "Mobile app crashes immediately on startup for Android 14 users.The crash happens without any error message.",
+    "priority": "HIGH",
+    "customer": "Rina Akter",
+    "createdAt": "2024-01-20"
+  },
+  {
+    "id": 1005,
+    "title": "Slow Dashboard Loading",
+    "status": "In Progress",
+    "description": "Admin dashboard takes more than 25 seconds to load.Performance drops significantly during peak hours.",
+    "priority": "HIGH",
+    "customer": "David Lee",
+    "createdAt": "2024-01-20"
+  },
+  {
+    "id": 1007,
+    "title": "Refund Not Processed",
+    "status": "Open",
+    "description": "Customer did not receive refund for a cancelled order.\nSupport team has been notified but resolution is pending.",
+    "priority": "HIGH",
+    "customer": "Omar Faruk",
+    "createdAt": "2024-01-22"
+  },
+  {
+    "id": 1009,
+    "title": "Two-Factor Authentication Failing",
+    "status": "In Progress",
+    "description": "2FA codes are being rejected despite being valid.Users are unable to log in until this is fixed.",
+    "priority": "HIGH",
+    "customer": "Hasan Mahmud",
+    "createdAt": "2024-01-24"
+  },
+  {
+    "id": 1010,
+    "title": "Report Download Stuck",
+    "status": "Open",
+    "description": "Monthly sales report download freezes at 50%.\nCustomer cannot download their January invoice from the billing section.",
+    "priority": "MEDIUM",
+    "customer": "Anna Becker",
+    "createdAt": "2024-01-25"
+  },
+  {
+    "id": 1012,
+    "title": "Order Status Not Updating",
+    "status": "In Progress",
+    "description": "Order stuck on Customer cannot download their January invoice from the billing section.The download button is not responding.",
+    "priority": "HIGH",
+    "customer": "Maya Chowdhury",
+    "createdAt": "2024-01-26"
+  },
+  {
+    "id": 1013,
+    "title": "Suspicious Login Attempts",
+    "status": "Open",
+    "description": "Customer reports multiple suspicious login attempts.Immediate investigation required to secure the account.",
+    "priority": "HIGH",
+    "customer": "James Wilson",
+    "createdAt": "2024-01-26"
+  },
+  {
+    "id": 1015,
+    "title": "Delayed Notifications",
+    "status": "Open",
+    "description": "Push notifications on iOS arrive 20–30 minutes late.Users report missing important ...",
+    "priority": "MEDIUM",
+    "customer": "Daniel Garcia",
+    "createdAt": "2024-01-28"
+  }
+]
